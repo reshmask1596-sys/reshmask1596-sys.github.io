@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reshma Shaik | Data &amp; BI Analyst Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of a data and business intelligence analyst. Shows three analytics projects, skills, experience and contact details. Looks like a clean one-page résumé site, similar to a data analyst portfolio.">
+<style>
+:root{--bg:#f7f8fa;--card:#ffffff;--text:#1d2433;--muted:#5a6578;--accent:#2457c5;--line:#e1e5ec;--tag:#e8effc;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10141c;--card:#171d29;--text:#e8ecf3;--muted:#a3adbf;--accent:#7fa6ff;--line:#2a3345;--tag:#212c45}}
+:root[data-theme="dark"]{--bg:#10141c;--card:#171d29;--text:#e8ecf3;--muted:#a3adbf;--accent:#7fa6ff;--line:#2a3345;--tag:#212c45}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55}
+main{max-width:860px;margin:0 auto;padding:32px 20px 56px}
+h1{font-size:2rem;margin:0 0 4px}
+h2{font-size:1.15rem;margin:36px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--line);text-transform:uppercase;letter-spacing:.06em}
+h3{font-size:1.05rem;margin:0 0 2px}
+.tag-line{color:var(--muted);margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+.meta{color:var(--muted);font-size:.9rem;margin:0 0 8px}
+ul{margin:8px 0 0;padding-left:20px}
+li{margin-bottom:5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tags span{background:var(--tag);color:var(--accent);border-radius:999px;padding:3px 10px;font-size:.8rem;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.grid .card{margin:0}
+a{color:var(--accent)}
+.contact a{margin-right:16px;display:inline-block}
+.stat{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0 0}
+.stat div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.stat b{display:block;font-size:1.25rem;color:var(--accent)}
+.stat small{color:var(--muted)}
+footer{color:var(--muted);font-size:.85rem;margin-top:36px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Reshma Shaik</h1>
+<p class="tag-line">Data &amp; BI Analyst · SQL, Power BI, Python · SAP (SD, MM, PP)</p>
+<p>Data and BI analyst with an M.S. in Business Analytics (University of New Haven, Dec 2026) and 3+ years of professional experience in SAP business systems. I build Power BI dashboards, SQL Server data warehouses and ETL pipelines, and I validate large datasets so the numbers can be trusted.</p>
+<p class="contact"><a href="mailto:reshmask1596@gmail.com">reshmask1596@gmail.com</a><a href="https://www.linkedin.com/in/reshmashaik-369099216">LinkedIn</a><a href="https://github.com/reshmask1596-sys">GitHub</a><span>West Haven, CT</span></p>
+<div class="stat">
+<div><b>5.38M</b><small>records audited</small></div>
+<div><b>0.994</b><small>model test R²</small></div>
+<div><b>160+</b><small>datasets in a warehouse</small></div>
+<div><b>30–40%</b><small>faster programs</small></div>
+</div>
+</header>
+
+<h2>Projects</h2>
+
+<section class="card">
+<h3>Traffic Congestion Analytics, Port Authority of NY &amp; NJ</h3>
+<p class="meta">Graduate capstone · Oct 2026 – Dec 2026 · team of five</p>
+<ul>
+<li>Delivered an interactive Power BI management dashboard with dynamic filtering by facility, vehicle class, time horizon and toll violation risk; all data is embedded, so the client can use it without importing files.</li>
+<li>Led the data quality audit on 5,383,378 hourly toll records, reconciling 41,101 quasi-duplicate records (5.85M vehicles) instead of deleting them; the integrated data matched the source exactly and all 18 validation checks passed.</li>
+<li>Built a 12-year monthly traffic volume model for six crossings with H2O AutoML gradient boosting and an independent scikit-learn replication: test R² 0.994, median error 2.7%.</li>
+<li>Corrected the bus terminal ridership aggregation (summed versus averaged sampled Wednesdays) and verified it against the approved dataset with zero difference.</li>
+<li>Compared same-day detection with night-before warning for a low-traffic day alert model: recall at the default threshold fell from 69% to 36%, which shows the trade-off when setting alerts.</li>
+</ul>
+<div class="tags"><span>Python</span><span>Jupyter</span><span>H2O AutoML</span><span>scikit-learn</span><span>Power BI</span><span>GitHub</span></div>
+</section>
+
+<section class="card">
+<h3>Passenger and Bus Demand Forecasting, Port Authority of NY &amp; NJ</h3>
+<p class="meta">Graduate project · Jan 2025 – Dec 2025</p>
+<ul>
+<li>Consolidated 160+ datasets into a SQL Server data warehouse (star schema, slowly changing dimensions) using SSIS ETL packages.</li>
+<li>Added external drivers (gas prices, weather, events) to improve forecasts; built SSAS OLAP cubes and a Power BI dashboard; used SAS (PROC SQL) to query the warehouse.</li>
+</ul>
+<div class="tags"><span>SQL Server</span><span>SSIS</span><span>SSAS</span><span>Power BI</span><span>SAS</span></div>
+</section>
+
+<section class="card">
+<h3>Predictive Modeling &amp; Generative AI Labs, Google Cloud</h3>
+<p class="meta">Graduate labs · Oct 2026 – Dec 2026</p>
+<ul>
+<li>Developed 4+ regression, 4+ forecasting and 4+ classification models with AutoML, deployed through Vertex AI endpoints.</li>
+<li>Built BigQuery ML models (logistic regression, boosted trees, anomaly detection) and a multimodal RAG workflow with Gemini in Vertex AI Workbench.</li>
+</ul>
+<div class="tags"><span>BigQuery ML</span><span>Vertex AI</span><span>Gemini</span><span>RAG</span></div>
+</section>
+
+<h2>Experience</h2>
+<section class="card">
+<h3>Senior Software Engineer, SAP ABAP · Capgemini</h3>
+<p class="meta">Aug 2021 – Dec 2024 · Telangana, India</p>
+<ul>
+<li>Built Power BI dashboards on SAP data for SD and MM department leads, used in monthly operational reviews.</li>
+<li>Designed 20–25 CDS Views and OData services powering 8–10 Fiori/UI5 applications for 150–200 business users.</li>
+<li>Led performance tuning with SAT and ST05, cutting program execution times by 30–40% (a core SD reporting job from about 12 to 7 minutes).</li>
+<li>Built daily batch interfaces (500–1,000 transactions) between SAP and downstream systems via IDoc, RFC, BAPI and Web Services, validating data accuracy.</li>
+<li>Delivered an SD-FI billing automation enhancement that reduced billing cycle time by 30%.</li>
+</ul>
+</section>
+
+<h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>Data &amp; BI</h3><p class="meta">Power BI (DAX), Tableau, advanced Excel, SSRS, SSAS</p></div>
+<div class="card"><h3>SQL &amp; ETL</h3><p class="meta">SQL, T-SQL, SQL Server, SSIS, star schema, SAS (PROC SQL)</p></div>
+<div class="card"><h3>Python &amp; ML</h3><p class="meta">Pandas, NumPy, scikit-learn, H2O AutoML, R, forecasting</p></div>
+<div class="card"><h3>Cloud &amp; AI</h3><p class="meta">BigQuery ML, Vertex AI, Gemini, RAG</p></div>
+<div class="card"><h3>SAP</h3><p class="meta">S/4HANA, ABAP, CDS Views, OData, Fiori</p></div>
+</div>
+
+<h2>Education &amp; Certifications</h2>
+<section class="card">
+<p><b>M.S. Business Analytics</b>, University of New Haven (expected Dec 2026)<br><b>B.Tech Electrical &amp; Electronics Engineering</b>, MIC College of Technology, JNTUK (2017–2021)</p>
+<ul>
+<li>SAP Certified Development Associate: ABAP with SAP NetWeaver</li>
+<li>Hypothesis Testing in R and Dashboard Design Concepts (DataCamp); Python for Everybody (Coursera)</li>
+</ul>
+</section>
+
+<footer>© Reshma Shaik · Data &amp; BI Analyst</footer>
+</main>
+</body>
+</html>
